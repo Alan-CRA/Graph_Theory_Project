@@ -9,7 +9,7 @@ def choose_table():
         if choice.lower() in ["q", "quit", "exit"]:
             return None
 
-        if choice.isdigit() and 1 <= int(choice) <= 14:
+        if choice.isdigit() and int(choice) >= 1:
             filename = os.path.join(folder, f"table {int(choice)}.txt")
             if os.path.isfile(filename):
                 return filename
